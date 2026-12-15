@@ -96,11 +96,11 @@ Practical networking configuration and troubleshooting using Cisco IOS and Cisco
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL_ADDRESS">
+<a href="mailto:brunomanzini314@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://linkedin.com/in/Bruno">
+<a href="https://linkedin.com/in/Bruno Manzini">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 

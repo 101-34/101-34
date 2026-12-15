@@ -4,7 +4,7 @@
 
 ### ICT Graduate | Software Developer | Technology Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile!;Building+practical+software+solutions;Learning+and+growing+every+day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile!;Building+practical+software+solutions;Always+learning+and+improving" alt="Typing SVG" />
 
 </div>
 
@@ -14,25 +14,33 @@
 
 I'm an ICT graduate from the **University of Mpumalanga**, passionate about software development, information systems, networking and cybersecurity.
 
-I enjoy developing practical technology solutions, exploring new tools and continuously improving my technical skills.
+I enjoy building practical technology solutions, exploring new technologies and continuously improving my technical skills.
 
 - 🎓 ICT Graduate – University of Mpumalanga
-- 💻 Interested in software development and IT
-- 🔐 Exploring cybersecurity and networking
-- 🚀 Building practical applications and projects
-- 🎯 Open to graduate opportunities and junior IT roles
+- 💻 Interested in software development and information technology
+- 🔐 Interested in cybersecurity and networking
+- 🚀 Building practical applications and software projects
+- 🎯 Open to graduate programmes, internships and junior IT opportunities
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages & Web Technologies
+### Programming Languages & Web Technologies
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,kotlin,mysql" />
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,kotlin" />
 </p>
 
-### Tools & Platforms
+### Backend, Database & Data Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=firebase,mysql" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
+</p>
+
+### Development Tools & Platforms
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
@@ -41,6 +49,7 @@ I enjoy developing practical technology solutions, exploring new tools and conti
 ### Networking & Cybersecurity
 
 - Cisco IOS
+- Cisco Packet Tracer
 - Network configuration and troubleshooting
 - Cybersecurity fundamentals
 - Web security
@@ -59,7 +68,7 @@ A web-based scholar transport management solution designed to support administra
 
 A software project designed to support clinic appointment scheduling and patient management.
 
-**Focus:** Information management and appointment scheduling.
+**Focus:** Appointment scheduling and information management.
 
 ### 3. Cisco IOS Networking Project
 
@@ -85,11 +94,21 @@ Practical networking configuration and troubleshooting using Cisco IOS and Cisco
 
 ## 🤝 Connect With Me
 
-<p align="center">
-<a href="https://github.com/101-34">
-<img src="https://img.shields.io/badge/GitHub-101--34-181717?style=for-the-badge&logo=github" />
+<div align="center">
+
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-</p>
+
+<a href="https://linkedin.com/in/Bruno">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/101-34">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
